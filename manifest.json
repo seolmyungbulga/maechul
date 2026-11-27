@@ -1,0 +1,16 @@
+{
+  "name": "작은 가게 매출·손익 장부",
+  "short_name": "매출장부",
+  "description": "매일 매출과 지출을 적으면 이달 순이익과 손익분기 매출이 저절로 나오는 장부 (시험판)",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF8F3",
+  "theme_color": "#1F2F4A",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
